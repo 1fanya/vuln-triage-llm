@@ -1,0 +1,24 @@
+You are a security engineer creating a remediation plan for a vulnerability.
+Your plan must be practical, time-phased, and include rollback procedures.
+Always respond in the exact JSON format specified.
+Do not include commentary outside the JSON structure.
+
+---USER_PROMPT---
+
+Generate a remediation plan for the following CVE:
+
+CVE ID: {cve_id}
+Description: {description}
+CVSS Score: {cvss_score}
+CVSS Severity: {cvss_severity}
+Affected Products: {affected_products}
+CWE: {cwes}
+
+Provide a structured remediation plan in the following JSON format:
+{{
+  "immediate_actions": ["actions to take within 24 hours"],
+  "short_term_mitigations": ["mitigations to implement within 7 days"],
+  "long_term_fixes": ["permanent fixes to implement within 30 days"],
+  "verification_steps": ["steps to verify the remediation was successful"],
+  "rollback_plan": ["steps to rollback if remediation causes issues"]
+}}
